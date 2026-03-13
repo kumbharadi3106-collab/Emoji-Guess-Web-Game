@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Emoji Guess Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <span class="logo"><span></span> EmojiGuess</span>
+  <div class="nav-links">
+    <button id="nav-home">Home</button>
+    <button id="nav-play">Play</button>
+    <button id="nav-leaderboard">Leaderboard</button>
+  </div>
+</nav>
+
+<div class="container">
+  <section id="home">
+    <div class="home-emoji">🤔</div>
+    <h1>Emoji Guess!</h1>
+    <p>Figure out the movie or brand from the emojis. Easy right?</p>
+    <button class="primary-btn" id="start-btn">Let's Play →</button>
+  </section>
+
+  <section id="play" class="hidden">
+    <div class="stats-panel">
+      <span>Level <b id="level-display">1</b></span>
+      <span>Score: <b id="score-display">0</b></span>
+      <span class="timer-wrap">⏱ <b id="timer-display">30</b>s</span>
+    </div>
+    <div class="emoji-card" id="emoji-display"></div>
+    <p id="feedback-msg"></p>
+    <div class="input-area">
+      <input type="text" id="answer-input" placeholder="Your guess..." autocomplete="off">
+      <button class="primary-btn" id="submit-btn">Go!</button>
+    </div>
+    <div class="actions">
+      <button class="hint-btn" id="hint-btn">💡 Hint <span class="hint-cost">(-5 pts)</span></button>
+      <button class="skip-btn" id="skip-btn">⏭ Skip</button>
+    </div>
+  </section>
+
+  <section id="leaderboard" class="hidden">
+    <h2>🏆 Top Scores</h2>
+    <ul id="leaderboard-list"></ul>
+    <button class="primary-btn" id="play-again-btn">Play Again</button>
+  </section>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
